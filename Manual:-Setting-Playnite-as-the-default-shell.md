@@ -54,7 +54,7 @@ else
 ## Creating a exe to open explorer
 ### Why this needs to be done?
 When playnite runs the closing script tries to open explorer as a child process of its own instead of as its own separate process, using the bat2exe converter we can use a bat file that opens explorer as a new process.
-#### Setup
+### Setup
 1. Open your bat2exe program and enter the following Batchscript:
 ```
 @ECHO OFF
