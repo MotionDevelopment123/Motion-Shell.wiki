@@ -1,4 +1,4 @@
-# This guide will walk you through the steps to set Playnite as your default shell without using my script.
+This guide will walk you through the steps to set Playnite as your default shell without using my script.
 If you are not confident using CMD, Powershell or making edits to your registry i would recommend using my script to automate the process.
 
 ## Getting started:
@@ -51,10 +51,10 @@ else
 }
 ```
 
-## Creating a exe to open explorer
-### Why this needs to be done?
+### Creating a exe to open explorer
+#### Why this needs to be done?
 When playnite runs the closing script tries to open explorer as a child process of its own instead of as its own separate process, using the bat2exe converter we can use a bat file that opens explorer as a new process.
-### Setup
+#### Setup
 1. Open your bat2exe program and enter the following Batchscript:
 ```
 @ECHO OFF
