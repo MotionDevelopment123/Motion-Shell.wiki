@@ -7,13 +7,15 @@ Before we can start you need to ensure the following pre-requisites are met:
 * Playnite is closed (use "Exit Playnite" from within playnite, using the X to the top right will minimise it into the System Tray)
 * Any BAT to EXE converter, i personally use the following: [https://www.battoexeconverter.com/](https://www.battoexeconverter.com/)
 
-## Setup:
+## Setup
+### Setting Playnite as the default Shell program
 1. Locate where you have installed Playnite to, this can usually be found at `C:\Users\%USERNAME%\AppData\Local\Playnite` (Copying and pasting the address provided into explorer will take you to that location on the profile currently signed in).
 
 2. Open Registry Editor and paste `Computer\HKEY_CURRENT_USER\Software\Microsoft\Windows NT\CurrentVersion\Winlogon` into the top bar or manually navigate there through the sidebar
 
 3. In this registry we need to right click and select `New > String Value`, Name the new value `shell` and double click the new value and paste the location of your Playnite.Fullscreen.exe such as `C:\Users\Motion\AppData\Local\Playnite\Playnite.Fullscreen.exe` then confirm with OK once done, Registry Editor can now be closed.
 
+### Setting Playnite to open explorer upon closure
 4. Open Playnite in desktop mode and click the logo at the top left to select Settings and go to `Scripts` and select `Application Scripts`
 
 5. Paste the following into the `Execute on application start` section:
@@ -49,4 +51,14 @@ else
 }
 ```
 
+### Creating a exe to open explorer
+#### Why this needs to be done?
+When playnite runs the closing script tries to open explorer as a child process of its own instead of as its own separate process, using the bat2exe converter we can use a bat file that opens explorer as a new process.
 
+1. Open your bat2exe program and enter the following Batchscript:
+```
+@ECHO OFF
+START explorer
+EXIT
+```
+2. build the exe and ensure its name when saved is `Windows-Shell.exe` and saved to
