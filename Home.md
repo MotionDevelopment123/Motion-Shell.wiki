@@ -3,6 +3,9 @@ Welcome to the Motion-Shell wiki where you can find guides and information such 
 Please use the navigation bar to the right to locate what you are looking for.
 
 If you have any suggestions on how I can improve on what I have done or notice a issue please contact me at: [unknown.motion123@gmail.com](mailto:unknown.motion123@gmail.com)
+***
+Guides available to follow:
+
 
 ***
 ## Recent things that are noteworthy:
