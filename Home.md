@@ -5,7 +5,7 @@ Please use the navigation bar to the right to locate what you are looking for.
 If you have any suggestions on how I can improve on what I have done or notice a issue please contact me at: [unknown.motion123@gmail.com](mailto:unknown.motion123@gmail.com)
 ***
 Guides available to follow:
-
+[Manual: Setting Playnite as the default shell](https://github.com/MotionDevelopment123/Motion-Shell/wiki/Manual:-Setting-Playnite-as-the-default-shell)
 
 ***
 ## Recent things that are noteworthy:
