@@ -50,6 +50,7 @@ else
     # Execute when running in Fullscreen mode
 }
 ```
+7. Click Save.
 
 ### Creating a exe to open explorer
 #### Why this needs to be done?
@@ -61,4 +62,8 @@ When playnite runs the closing script tries to open explorer as a child process 
 START explorer
 EXIT
 ```
-2. build the exe and ensure its name when saved is `Windows-Shell.exe` and saved to
+2. build the exe and ensure its name when saved is `Windows-Shell.exe` and saved to `C:\Users\%USERNAME%\Motion-Shell\Playnite-NSV` due to the way the above scripts are set, if you want to change this you would need to also change some of the above scripts.
+
+Playnite is now set as the default shell when you next sign in, whenever you enter Playnite's fullscreen mode if the Window shell is open it will be closed and when you re enter desktop mode or exit Playnite the windows Shell is restored.
+
+If you add a desktop or start menu shortcut to the `Playnite.Fullscreen.exe` it will reclose the Windows shell and return to the gaming mode similar to how the Steam Deck works.
