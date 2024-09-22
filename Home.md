@@ -7,6 +7,10 @@ If you have any suggestions on how I can improve on what I have done or notice a
 ### Guides available to follow:
 - [Manual: Setting Playnite as the default shell](https://github.com/MotionDevelopment123/Motion-Shell/wiki/Manual:-Setting-Playnite-as-the-default-shell)
 
+### Downloads:
+- [Playnite as shell](https://github.com/MotionDevelopment123/Motion-Shell/releases/latest)
+  - A script that will set Playnite as the default shell, when Playnite is closed or switched to desktop mode the Windows Shell will launch. If the user reopens fullscreen mode in Playnite the Windows shell is closed.
+
 ***
 ## Recent things that are noteworthy:
 
